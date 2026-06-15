@@ -10,7 +10,7 @@ if [ -z "$1" ]; then
     exit 1;
 fi 
 
-chmod u=rw,g=r,o=r -R $1 # ustawienie uprawnień do katalogu z plikami
+chmod 755 -R $1 # ustawienie uprawnień do katalogu z plikami
 docker build --tag nginx_pliki . # budowanie kontenera
   
 docker run -d \
